@@ -1,0 +1,6 @@
+models/
+*.pt
+*.bin
+*.wav
+*.mp3
+ffmpeg-*

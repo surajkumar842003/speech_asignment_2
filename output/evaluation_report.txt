@@ -1,0 +1,25 @@
+============================================================
+EVALUATION REPORT
+============================================================
+
+── Word Error Rate (WER) ──
+  Overall WER: 0.2209
+  English WER: N/A (no English segments detected)
+  Hindi WER:   0.2209 ✓ (target <25%)
+
+── Mel-Cepstral Distortion (MCD) ──
+  MCD: 5.5905 ✓ (target <8.0)
+
+── LID Switching Accuracy ──
+  Precision: 0.4979
+  Recall:    0.5000
+  F1:        0.4989
+  Mean Error: 10.0ms ✓ (target <200ms)
+
+── Anti-Spoofing EER ──
+  EER: 0.0007 ✓ (target <10%)
+
+── Adversarial Robustness ──
+  No successful inaudible attack found
+
+============================================================

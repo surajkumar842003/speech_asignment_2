@@ -1,0 +1,16 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+librosa>=0.10.0
+soundfile>=0.12.0
+transformers>=4.36.0
+whisper @ git+https://github.com/openai/whisper.git
+epitran>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+jiwer>=3.0.0
+resemblyzer>=0.1.3
+pydub>=0.25.1
